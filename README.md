@@ -22,7 +22,7 @@ generated_date: "2026-07-18"
 | [GUIDE.md](GUIDE.md) | 운영 철학, AI 역할, 주간 학습 사이클, 가족 활동, 부모의 역할 |
 | [ROADMAP.md](ROADMAP.md) | 1~3단계(6개월/1~2년/3년 이상) 목표와 성공 지표 |
 | [CURRICULUM/](CURRICULUM/) | 52주 커리큘럼 및 8개 시즌(과학·한국사·세계사·경제·기술·의학·사회·철학심리)별 주제·주요 소스 |
-| [PROMPTS/](PROMPTS/) | 수준별(초6/중3/성인) 지문 생성, 토론 질문, 부모 가이드, PDF 생성용 AI 프롬프트 |
+| [PROMPTS/](PROMPTS/) | 수준별(중1/중3/성인) 지문 생성, 토론 질문, 부모 가이드, PDF 생성용 AI 프롬프트 |
 | [TEMPLATES/](TEMPLATES/) | 매주 생성되는 PDF 6종의 템플릿 |
 | [KNOWLEDGE_GRAPH/](KNOWLEDGE_GRAPH/) | 주제 간 연결을 누적하는 지식 지도 |
 | [WEEKLY/](WEEKLY/) | 주차별 생성 결과물 아카이브 (Week01, Week02, ...) |
